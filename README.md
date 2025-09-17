@@ -1,4 +1,4 @@
-# Marvellous Portal
+# StudentPortal_SpringBoot_Lombok
 
 <div align="center">
 
